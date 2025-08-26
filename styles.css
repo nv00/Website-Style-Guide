@@ -1,0 +1,70 @@
+*{
+    background-color: #181a1b;
+}
+
+.Tahoma h3, .Tahoma p{
+    font-family: "Tahoma";
+}
+
+.Mono h3, .Mono p{
+    font-family: "Ubuntu Mono";
+}
+
+.Nokora h3, .Nokora p{
+    font-family: "Nokora";
+}
+
+h1 {
+    font-family: Tahoma;
+    color: #FFFAF0;
+    padding: 2px 20px;
+}
+
+#title{
+    text-align: center;
+}
+
+h2, h3, p, ul{
+    padding: 2px 20px;
+    font-family: "Nokora";
+    color: #FFFAF0;
+}
+
+.container{
+    border: 1px solid #FFFAF0;
+    margin: 2% 5%;
+}
+
+#l1, #l2, #l3, #l4{
+    display: inline-block;
+    width: 50%;
+    text-align: center;
+    margin: 20px auto;
+    border-radius: 5px;
+    min-height: 100px;
+    font-family: "Ubuntu Mono";
+}
+
+#l1{
+    background-color: #635985;
+}
+
+#l2{
+    background-color: #443C68;
+}
+
+#l3{
+    background-color: #393053;
+}
+
+#l4{
+    background-color: #18122B;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.italic{
+    font-style: italic;
+}
